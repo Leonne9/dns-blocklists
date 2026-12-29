@@ -1,6 +1,6 @@
 {
-  "verified_at": "2026-12-28T22:38:12.102168Z",
-  "build_id": "20261228T223551.855354Z",
+  "verified_at": "2026-12-29T07:19:58.048684Z",
+  "build_id": "20261229T071732.784732Z",
   "result": "passed",
   "files": [
     {
@@ -10,9 +10,9 @@
       "authentication": false,
       "cookies_sent": false,
       "content_type": "text/plain",
-      "bytes": 4199996,
-      "sha256": "f4d1c0719550a4a84dc59c33c7b1f81be07c0e736302a70580b668ba726dc86c",
-      "rules": 224730,
+      "bytes": 4199998,
+      "sha256": "5f5d377695ab27e151f37c1107a3bb75704dfb2af8e9bbaee4409eb15e72b5e7",
+      "rules": 224748,
       "result": "passed"
     },
     {
@@ -22,9 +22,9 @@
       "authentication": false,
       "cookies_sent": false,
       "content_type": "text/plain",
-      "bytes": 4199984,
-      "sha256": "7d5626ec342d1af3fa821420aa6e3e08fc5e4385ddce85030e7ef39fdab1f240",
-      "rules": 196626,
+      "bytes": 4199991,
+      "sha256": "1e0e5d86d9d734736d03d81b9e916a99e6e7664578f0f89f16d38bd659c02e58",
+      "rules": 196630,
       "result": "passed"
     },
     {
@@ -34,9 +34,9 @@
       "authentication": false,
       "cookies_sent": false,
       "content_type": "text/plain",
-      "bytes": 4199990,
-      "sha256": "86f02c2ebdf54a5e560d1fcf003ace7466f87a94db1e55a7830abbcf721e0f35",
-      "rules": 194325,
+      "bytes": 4199988,
+      "sha256": "3f83d114ae0e1c02714e315806a2da7dc21396d050998e4846b91158340424bc",
+      "rules": 194348,
       "result": "passed"
     },
     {
@@ -46,9 +46,9 @@
       "authentication": false,
       "cookies_sent": false,
       "content_type": "text/plain",
-      "bytes": 3624098,
-      "sha256": "4d12ec54d8d32996e19e0501a94688f2a5e3b74c400d9f2d8ffe3d070be5600c",
-      "rules": 171892,
+      "bytes": 3623276,
+      "sha256": "2870619c3c3c2175e8d0a252954d3762611f6a4cfe4753b729740334bd72130e",
+      "rules": 171841,
       "result": "passed"
     },
     {
@@ -58,9 +58,9 @@
       "authentication": false,
       "cookies_sent": false,
       "content_type": "text/plain",
-      "bytes": 16223294,
-      "sha256": "d4c7f1f10387692c8b71e90598f4252a9634a4af43b3676209da719b9b126e65",
-      "rules": 787573,
+      "bytes": 16222479,
+      "sha256": "f6591bf3ac98dfca527bfea2d90bbc3fee07b8f9f9e7a8b7b2367afc9f828085",
+      "rules": 787567,
       "result": "passed"
     },
     {
@@ -70,9 +70,9 @@
       "authentication": false,
       "cookies_sent": false,
       "content_type": "text/plain",
-      "bytes": 317822,
-      "sha256": "7874a15188095dfd0825b330da84188a083c7288b6af0639ea4f713d408418db",
-      "rules": 15376,
+      "bytes": 317844,
+      "sha256": "73e68144c5a89eb57df971050c7dbcdc0d77080c03746a613c9b30f028a750f8",
+      "rules": 15377,
       "result": "passed"
     },
     {
@@ -82,9 +82,9 @@
       "authentication": false,
       "cookies_sent": false,
       "content_type": "text/plain",
-      "bytes": 4199987,
-      "sha256": "a8143d124e4ba760dd07a6e85d8dd832dd8b4dfe93a867317423f3bb0b6a5834",
-      "rules": 243977,
+      "bytes": 4199992,
+      "sha256": "32de1af7eaf6b6c4f083fcf568b92dd36d58bea5d8984f464993eed0e6ce4307",
+      "rules": 245152,
       "result": "passed"
     },
     {
@@ -94,9 +94,9 @@
       "authentication": false,
       "cookies_sent": false,
       "content_type": "text/plain",
-      "bytes": 4199987,
-      "sha256": "0b28e3aec8440a53cf26da2bd780e5ee184a5ceb2ea9aa2bad1b32ee41bcc9f4",
-      "rules": 217202,
+      "bytes": 4199994,
+      "sha256": "b7bc90366b0e630f72dac736fdd23658fcd4bb0b49f4a6e9cf661bb342ae568c",
+      "rules": 217684,
       "result": "passed"
     },
     {
@@ -106,9 +106,9 @@
       "authentication": false,
       "cookies_sent": false,
       "content_type": "text/plain",
-      "bytes": 4199994,
-      "sha256": "fdd49f824aadd8ebd645d1f8bf738e54bca0bb0d3ed8be099a9c4b9c2eec1422",
-      "rules": 215533,
+      "bytes": 4199993,
+      "sha256": "2666e70b91dfa74081d85cb4234bc61752e0f7816d46f21f0e2c795d860a66d8",
+      "rules": 215731,
       "result": "passed"
     },
     {
@@ -118,9 +118,9 @@
       "authentication": false,
       "cookies_sent": false,
       "content_type": "text/plain",
-      "bytes": 4199987,
-      "sha256": "21e68b50287a32ae4b330ce5c639361e8c74be86730608cc2b847da67c734ce3",
-      "rules": 215186,
+      "bytes": 4199983,
+      "sha256": "7e050e5e35263ef63561306a49f4278d8b80491edcd2f14c1636570fd07486fc",
+      "rules": 215263,
       "result": "passed"
     },
     {
@@ -130,9 +130,9 @@
       "authentication": false,
       "cookies_sent": false,
       "content_type": "text/plain",
-      "bytes": 4199987,
-      "sha256": "95319a9f0900c323fff2158e198bf29efdaeaf5274592ed35c3d8f5677590399",
-      "rules": 216788,
+      "bytes": 4199991,
+      "sha256": "12e2e0966dd032620e15913b1491ebe28c9137528d4a2b7a7307a14fcea72678",
+      "rules": 217733,
       "result": "passed"
     },
     {
@@ -143,8 +143,8 @@
       "cookies_sent": false,
       "content_type": "text/plain",
       "bytes": 4199997,
-      "sha256": "44f09b8a48b7cc128c011b98e6ea45f69f1177e9454b86fb6d6ec1861927e1bf",
-      "rules": 217808,
+      "sha256": "4de45302742cfb2716971200fb8719f9b88f03e6f800511631ab4ec63b18a1a7",
+      "rules": 216598,
       "result": "passed"
     },
     {
@@ -154,9 +154,9 @@
       "authentication": false,
       "cookies_sent": false,
       "content_type": "text/plain",
-      "bytes": 4199995,
-      "sha256": "9b5d881b9018cc12b36e3eed6f4628ed960d7d6e4c89879df9548166782f2d9c",
-      "rules": 220587,
+      "bytes": 4199989,
+      "sha256": "95f46c4ff551d498e4cfb09e5f466540f0c167de7b99e53207619c91a1da8548",
+      "rules": 221485,
       "result": "passed"
     },
     {
@@ -166,9 +166,9 @@
       "authentication": false,
       "cookies_sent": false,
       "content_type": "text/plain",
-      "bytes": 4199984,
-      "sha256": "66af5fef8ed3d11821c22494d6bf448bb37ee429506a8d8be7aa617e949a0273",
-      "rules": 212235,
+      "bytes": 4199973,
+      "sha256": "66a294c73e5f2af26359614330c57b810eab6330d97deac674c99d2b256d1a94",
+      "rules": 215072,
       "result": "passed"
     },
     {
@@ -178,9 +178,9 @@
       "authentication": false,
       "cookies_sent": false,
       "content_type": "text/plain",
-      "bytes": 4199985,
-      "sha256": "07ea4bc51f1443b5159ed2f4729c5fa3aac6072c8ccef94936375bd099970a7b",
-      "rules": 220659,
+      "bytes": 4199991,
+      "sha256": "7e94cccb85603f02c4698c3cce87226ca8261391eb5122fe5b2f4babba5a3145",
+      "rules": 219805,
       "result": "passed"
     },
     {
@@ -190,9 +190,9 @@
       "authentication": false,
       "cookies_sent": false,
       "content_type": "text/plain",
-      "bytes": 4199991,
-      "sha256": "42622019d697bde2f7aa2ee8d47d89530034abf1974e0ca6da2655ad45477e0a",
-      "rules": 216754,
+      "bytes": 4199990,
+      "sha256": "1f3e0a3ad3953da9893623967a5bde517c18c58cd3898ef196c231bbf80a1dae",
+      "rules": 216839,
       "result": "passed"
     },
     {
@@ -202,9 +202,9 @@
       "authentication": false,
       "cookies_sent": false,
       "content_type": "text/plain",
-      "bytes": 4199991,
-      "sha256": "f97891b0d5d1fdf64826d4d4999bf64b45c1ca797d5ce45368f4871389ac1c1a",
-      "rules": 212313,
+      "bytes": 4199995,
+      "sha256": "37e402a83667bcdcb7a02c591e4975451c5a2dc7f72674308f30a0162db8f146",
+      "rules": 214005,
       "result": "passed"
     },
     {
@@ -214,9 +214,9 @@
       "authentication": false,
       "cookies_sent": false,
       "content_type": "text/plain",
-      "bytes": 4199988,
-      "sha256": "473a20f333a5fda056e15741578003012f8e0a767c3cf016aeed9600fc948165",
-      "rules": 209672,
+      "bytes": 4199996,
+      "sha256": "d9b282ca879fad964618e42c7678bb9b29f56e1421b67ca872a90614445e9b50",
+      "rules": 214238,
       "result": "passed"
     },
     {
@@ -226,9 +226,9 @@
       "authentication": false,
       "cookies_sent": false,
       "content_type": "text/plain",
-      "bytes": 4199985,
-      "sha256": "47d96c8b54d3c90ea3a3fddbf97b54e2bf5f4ba4b666f94be3e7476195384903",
-      "rules": 225368,
+      "bytes": 4199996,
+      "sha256": "868803115aaebc7368427e8d3e3abe881634806c440dc57588d43e6f37e7f0d2",
+      "rules": 218211,
       "result": "passed"
     },
     {
@@ -238,9 +238,21 @@
       "authentication": false,
       "cookies_sent": false,
       "content_type": "text/plain",
-      "bytes": 4001449,
-      "sha256": "a79d076d69aec20141c4ab895fb204615581af05b2e8bda5fef288b557e318bf",
-      "rules": 204592,
+      "bytes": 4199983,
+      "sha256": "c2b6f9be235819075058d38aebf03eb60c102e7f5d9929f60904aae982a1cfad",
+      "rules": 217284,
+      "result": "passed"
+    },
+    {
+      "url": "https://leonne9.github.io/dns-blocklists/lists/new-domains-15.txt",
+      "http_status": 200,
+      "https_certificate_verified": true,
+      "authentication": false,
+      "cookies_sent": false,
+      "content_type": "text/plain",
+      "bytes": 787462,
+      "sha256": "d8aef893f461ed1660c6d252f6837ebdea8e818f0c882cedbaf7ddb76417209c",
+      "rules": 42367,
       "result": "passed"
     },
     {
@@ -251,7 +263,7 @@
       "cookies_sent": false,
       "content_type": "text/plain",
       "bytes": 29749,
-      "sha256": "e152bfe16083a423308dcf793094dfead263082cbadd54681a9aa697ef369374",
+      "sha256": "0daa8e87ae6e0a98cc697720c48c09908a1414a6141910120085957fa52a2482",
       "rules": 1894,
       "result": "passed"
     },
@@ -262,9 +274,9 @@
       "authentication": false,
       "cookies_sent": false,
       "content_type": "text/plain",
-      "bytes": 1476,
-      "sha256": "56ea58e2ccdc677d66328c3f446dea4335f60d274cda66a7269567153a13266a",
-      "rules": 128,
+      "bytes": 1468,
+      "sha256": "7da152aa45952e0c15b75c9881cf242ee7eddb1592c33554dfe17ac7f3fe4bfb",
+      "rules": 127,
       "result": "passed"
     },
     {
@@ -274,9 +286,9 @@
       "authentication": false,
       "cookies_sent": false,
       "content_type": "text/plain",
-      "bytes": 131406,
-      "sha256": "3de021e06bfc9e8c26c3aa5d1366c7c1730f51baf979bd80bc38e1256ae48ef0",
-      "rules": 9354,
+      "bytes": 131482,
+      "sha256": "01d5191fcdcfe7a3a9a95b32b32ac3a562aac66b7833e627d45ffcf01f01bbdb",
+      "rules": 9357,
       "result": "passed"
     },
     {
@@ -286,9 +298,9 @@
       "authentication": false,
       "cookies_sent": false,
       "content_type": "text/plain",
-      "bytes": 4199985,
-      "sha256": "ca4153b848b1d5ff20891196e33361e2f09b26ad5a7c034ea55c1d1ecb606642",
-      "rules": 157833,
+      "bytes": 4199991,
+      "sha256": "1d2c33b6cc248507f7e39eff52e1b452b8871825b12d6ab0977a37478336a4d9",
+      "rules": 157802,
       "result": "passed"
     },
     {
@@ -298,9 +310,9 @@
       "authentication": false,
       "cookies_sent": false,
       "content_type": "text/plain",
-      "bytes": 4199981,
-      "sha256": "fa0b1026f36e9ac25740ef7889f1c1bea11d456457ef06efbce7925d4930c9c3",
-      "rules": 159323,
+      "bytes": 4199999,
+      "sha256": "2595ab93a8a3675cd96b24bba9d83dae8811376ad8ad137de9467f9a8926eb4d",
+      "rules": 159260,
       "result": "passed"
     },
     {
@@ -310,9 +322,9 @@
       "authentication": false,
       "cookies_sent": false,
       "content_type": "text/plain",
-      "bytes": 4199996,
-      "sha256": "379d2927d9d6487dfeba49ac4bd3792cbde56fdedeaf1b294aa3ad78c10eb42e",
-      "rules": 157623,
+      "bytes": 4199990,
+      "sha256": "162a5a1ecf5c5b891fd4fff2acb0c12d14b8eb031fccdd94501211867d4f52f6",
+      "rules": 157526,
       "result": "passed"
     },
     {
@@ -322,9 +334,9 @@
       "authentication": false,
       "cookies_sent": false,
       "content_type": "text/plain",
-      "bytes": 4199992,
-      "sha256": "3a887081f4e56290e0e79138de0b2b12735a6f36102e31f6165926d49a8d0ee9",
-      "rules": 157220,
+      "bytes": 4199990,
+      "sha256": "e8b44585f72fd996c3efdbdac2ecb85454703b6e2f071c3e795289103fb6fd2e",
+      "rules": 157111,
       "result": "passed"
     },
     {
@@ -334,9 +346,9 @@
       "authentication": false,
       "cookies_sent": false,
       "content_type": "text/plain",
-      "bytes": 4199989,
-      "sha256": "e2ca1c29244a4a833b66ae5466091a0516576607222f0d8198503d1c5ecad07c",
-      "rules": 156309,
+      "bytes": 4199982,
+      "sha256": "72c4b9dbf65e1e027ecec54a382026f354bcabc4b17aff50052b3a58d1adaca7",
+      "rules": 156098,
       "result": "passed"
     },
     {
@@ -346,9 +358,9 @@
       "authentication": false,
       "cookies_sent": false,
       "content_type": "text/plain",
-      "bytes": 4199986,
-      "sha256": "8eb5629bd1bd2d6ba855d42cca4352d61970d385b37305a0fe023b26e73863fc",
-      "rules": 160101,
+      "bytes": 4199979,
+      "sha256": "cb72e7f697a5c5dc7050485cd8e3bd1666af6185d92e0dfaab35d0c5485a2e1d",
+      "rules": 160029,
       "result": "passed"
     },
     {
@@ -358,9 +370,9 @@
       "authentication": false,
       "cookies_sent": false,
       "content_type": "text/plain",
-      "bytes": 4199981,
-      "sha256": "099747321693c1ad4e39c1ad601c4e2279fe11c1705d61fb52535513b524e652",
-      "rules": 156018,
+      "bytes": 4199998,
+      "sha256": "820297cca55f70774380ce123f37b22cae9f5c9fcc3833fadbb7b9d8a5b1a669",
+      "rules": 155812,
       "result": "passed"
     },
     {
@@ -370,9 +382,9 @@
       "authentication": false,
       "cookies_sent": false,
       "content_type": "text/plain",
-      "bytes": 4199978,
-      "sha256": "960d799c0d6f1d12af625931781bc6963a4dd418f41d0817b5b71e946f71c45b",
-      "rules": 157387,
+      "bytes": 4199986,
+      "sha256": "ead8e00a8e75ba1291e73133385010bac170616fc8f9887c1d94eb5fbba3caeb",
+      "rules": 157262,
       "result": "passed"
     },
     {
@@ -382,9 +394,9 @@
       "authentication": false,
       "cookies_sent": false,
       "content_type": "text/plain",
-      "bytes": 4199997,
-      "sha256": "86242ceaadd9b07cc6db664d82797878e981f993e02b4cb7a31606a29eedc7ed",
-      "rules": 158425,
+      "bytes": 4199993,
+      "sha256": "2e0f9fa38181082a0a6773020dcce97711fb87940bf8099222ac3e42d53d201d",
+      "rules": 158253,
       "result": "passed"
     },
     {
@@ -394,9 +406,9 @@
       "authentication": false,
       "cookies_sent": false,
       "content_type": "text/plain",
-      "bytes": 4199990,
-      "sha256": "fc344f4a789c10fa9f1bc9e7d11f1cd0c8074bf06e3f098ce20cf6043cdae49d",
-      "rules": 157982,
+      "bytes": 4199996,
+      "sha256": "9866507d2a5f3ca72935896697826306e7686e1f598439bb65d2cb223fb6f756",
+      "rules": 158131,
       "result": "passed"
     },
     {
@@ -406,9 +418,9 @@
       "authentication": false,
       "cookies_sent": false,
       "content_type": "text/plain",
-      "bytes": 4199989,
-      "sha256": "89a15513324448c46033a64e3fe2309d727f06a920faf34d14868863e661b7db",
-      "rules": 158129,
+      "bytes": 4199980,
+      "sha256": "8ecc7277c8b96391069c5e0b573e1092511c9a604e97ed921d85a23bd459b27f",
+      "rules": 158017,
       "result": "passed"
     },
     {
@@ -418,9 +430,9 @@
       "authentication": false,
       "cookies_sent": false,
       "content_type": "text/plain",
-      "bytes": 4199995,
-      "sha256": "8406b946ba4779e1f45f616ee938e342cf2137b5f41e86efbcd76d6877a863d6",
-      "rules": 158101,
+      "bytes": 4199979,
+      "sha256": "90ff16052fd5c3fb7bd9efb7e8e60339581e025146640da160fe04c1a31e7746",
+      "rules": 158089,
       "result": "passed"
     },
     {
@@ -430,9 +442,9 @@
       "authentication": false,
       "cookies_sent": false,
       "content_type": "text/plain",
-      "bytes": 4199992,
-      "sha256": "f721a2ebbf81f8ca105508bb54da6c23c22a84c067682860af9197bc114d7fa9",
-      "rules": 155634,
+      "bytes": 4199980,
+      "sha256": "5c3197a299ebc7ada16b75c2c9004d8179c14ca355e9b097f32f867c1c1ee184",
+      "rules": 155401,
       "result": "passed"
     },
     {
@@ -443,8 +455,8 @@
       "cookies_sent": false,
       "content_type": "text/plain",
       "bytes": 4199979,
-      "sha256": "bb59b82bc45a5fbadee8e1be86afe8ab678bde64900d39c74228548dd9eec2ff",
-      "rules": 160541,
+      "sha256": "9174c56c0d301ce5546796d5abbb8934fc8b939c979c3a4f27f10a5cb143b3b4",
+      "rules": 160477,
       "result": "passed"
     },
     {
@@ -454,9 +466,9 @@
       "authentication": false,
       "cookies_sent": false,
       "content_type": "text/plain",
-      "bytes": 4199994,
-      "sha256": "24ef5dbb1e22c26c502f4e67c035c1c58691f2a7d94b4835689dc3d8659c9154",
-      "rules": 158881,
+      "bytes": 4199989,
+      "sha256": "631ccb99b406b41009721f7012ab11c9fd3146cbc3b0ad7c61aafe636f4635cc",
+      "rules": 158771,
       "result": "passed"
     },
     {
@@ -466,9 +478,9 @@
       "authentication": false,
       "cookies_sent": false,
       "content_type": "text/plain",
-      "bytes": 4199998,
-      "sha256": "bb7ead0f39c0f78ec2565b9222eeab568665bcac960bb0cc98495b67f6a10bb4",
-      "rules": 158337,
+      "bytes": 4199974,
+      "sha256": "bda6b5f64fc1501f752a2644379b415206561630302a6338245210304160e386",
+      "rules": 158303,
       "result": "passed"
     },
     {
@@ -478,9 +490,9 @@
       "authentication": false,
       "cookies_sent": false,
       "content_type": "text/plain",
-      "bytes": 3772027,
-      "sha256": "be1d0087b65d6e1f71bc7f02eb714f745d23d003dbb309fa442f03c4149f990d",
-      "rules": 125714,
+      "bytes": 3819133,
+      "sha256": "6afb66838b303c9767782e0f877c2a26b5f60084e0ed21c2555287c4e86531d5",
+      "rules": 127124,
       "result": "passed"
     }
   ]

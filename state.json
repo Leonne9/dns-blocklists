@@ -1,6 +1,6 @@
 {
   "project_version": "1.0.0",
-  "last_checkpoint": "2026-12-30T06:43:51.925041Z",
+  "last_checkpoint": "2026-12-30T19:41:44.047451Z",
   "current_stage": "published_and_verified",
   "completed_stages": [
     "sources",
@@ -16,10 +16,10 @@
   "pending_stages": [],
   "sources_configured": 9,
   "sources_working": 9,
-  "unique_rules": 5918384,
-  "generated_files": 41,
+  "unique_rules": 5902606,
+  "generated_files": 42,
   "deployment_status": "verified",
-  "last_successful_build": "20261230T064202.291209Z",
-  "LAST_KNOWN_GOOD_BUILD": "20261230T064202.291209Z",
+  "last_successful_build": "20261230T193911.311705Z",
+  "LAST_KNOWN_GOOD_BUILD": "20261230T193911.311705Z",
   "next_action": "Check the last Actions run and public manifest; do not recreate infrastructure."
 }

@@ -1,6 +1,6 @@
 # STATUS DO PROJETO
 
-Última atualização: 2026-12-30T06:43:51.925041Z
+Última atualização: 2026-12-30T19:41:44.047451Z
 Etapa atual: publicado e verificado
 Percentual aproximado concluído: 100% da infraestrutura; ativação no AdGuard é separada.
 
@@ -10,5 +10,5 @@ PENDENTE: cadastrar URLs no AdGuard e conferir limite de listas/regras da conta.
 PROBLEMAS: []
 DECISÕES: GitHub Pages e Actions públicos; sem serviços pagos.
 SERVIÇOS: GitHub.
-LAST_KNOWN_GOOD_BUILD: 20261230T064202.291209Z
+LAST_KNOWN_GOOD_BUILD: 20261230T193911.311705Z
 NEXT_ACTION: verificar último Actions, state.json e manifesto; continuar sem recriar projeto.
